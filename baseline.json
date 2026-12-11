@@ -1,0 +1,60 @@
+{
+  "appCommit": "f5fdc3bad",
+  "skills": [
+    {
+      "id": "test-generation",
+      "app": "system-skills/test-generation",
+      "tree": "abcb3425954270df6d7114149c3a997636f1f5bd3e7dec64c7347da0de4e30e8"
+    },
+    {
+      "id": "automation-script",
+      "app": "system-skills/automation-script",
+      "tree": "b2faeb5d554beea178ea2f4265c5bd2efdd539b923d60dd5704a0a33f0b66a88"
+    },
+    {
+      "id": "api-script-generation",
+      "app": "system-skills/api-script-generation",
+      "tree": "75f830bc6fa3899cfe0ccb1204e1803573516219cac498f675b830db4476c287"
+    },
+    {
+      "id": "manual-test-execution",
+      "app": "system-skills/manual-test-execution",
+      "tree": "8d263b7c60bbdf38ed36102c3883cc4b1b07a5662dd2097ee70754a3769a8add"
+    },
+    {
+      "id": "business-analysis",
+      "app": "system-skills/business-analysis",
+      "tree": "bcb733b8c6f83319d6e800ef32a5cfd4224f322b531ea80c70cf2b0aa4c3ca7c"
+    },
+    {
+      "id": "bug-report",
+      "app": "system-skills/bug-report",
+      "tree": "1b5e20f519fb104af6402cb725edbe0c6fb527cf04c2e9217635f2194cd84b75"
+    },
+    {
+      "id": "retrieve-test-cases",
+      "app": "shared-skills/retrieve-test-cases",
+      "tree": "c946d5c9e68f25ef269c8220bd04bdf88a1f3d3c5c2dbb1e5b8cc0d56b258430"
+    },
+    {
+      "id": "test-bug-filing",
+      "app": "shared-skills/test-bug-filing",
+      "tree": "3e738d17a6c6bb41dcae7c6a4f5ec8c9155d5feb8097423296bacd41b4a9655c"
+    },
+    {
+      "id": "test-design-techniques",
+      "app": "shared-skills/test-design-techniques",
+      "tree": "f4b50c16a87309425e5f797cdb3bc5e0827fad737d1806270baba9f3cd07b902"
+    },
+    {
+      "id": "test-management-tools",
+      "app": "shared-skills/test-management-tools",
+      "tree": "154a099df99f4c660238fe7c5d41f5aac1e837e30087fb8e2241a0f8f9310f99"
+    },
+    {
+      "id": "test-result-sync",
+      "app": "shared-skills/test-result-sync",
+      "tree": "20964728ef1982aada173cdf4244d67844c2251955e7fcd181b4bd17ab43d192"
+    }
+  ]
+}

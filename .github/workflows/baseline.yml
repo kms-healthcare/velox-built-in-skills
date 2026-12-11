@@ -1,0 +1,27 @@
+name: Baseline
+
+# Guards skills/, which is generated from baseline.json and never edited by hand, and runs the
+# script's own tests.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    name: Baseline check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check skills/
+        run: node scripts/baseline.mjs check
+      - name: Test the script
+        run: node --test scripts/baseline.test.mjs
