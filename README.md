@@ -1,4 +1,4 @@
-# velox-ai
+# velox-built-in-skills
 
 The skills built into the Velox desktop app, published as plain
 folders so a team can read them and start its own skill from one of them. Each is a folder with a
@@ -42,7 +42,7 @@ commit they came from.
 ## Repository layout
 
 ```
-velox-ai/
+velox-built-in-skills/
 ├── skills/<skill>/SKILL.md (+ references/, scripts/)   # generated exports, never edited by hand
 ├── baseline.json                                       # each skill's app folder and tree hash, the app commit
 └── scripts/baseline.mjs                                # sync and check (tests: baseline.test.mjs)
